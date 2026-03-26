@@ -1,0 +1,15 @@
+{
+  "name": "ollama-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reusable Ollama adapter with function calling and reasoning workflow",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "example:reasoning": "node examples/reasoning-task.js",
+    "example:compare": "node examples/compare-models.js",
+    "example:simple": "node examples/simple-chat.js"
+  },
+  "keywords": ["ollama", "llm", "agent", "function-calling"],
+  "license": "MIT"
+}
